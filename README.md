@@ -37,4 +37,4 @@ Week 5: Testing & Final Presentation
 
 🔗 Project Links:
 - Google Drive:
-- Figma:
+- Figma:https://www.figma.com/design/lMj8ajrEaBLol8Xlm1bnpC/G-832-Team-1-Leila-App?node-id=1-3375&t=C6wwnOsExBEE8Ih3-1
